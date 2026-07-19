@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedVantage - Enterprise Health & Medical Suite</title>
+    <!-- FontAwesome Vector Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+    
+    
+       
+</head>
+<body>
+
+    <!-- INTERACTIVE VIEWPORT HEADER -->
+    <header id="siteHeader">
+        <div class="container navbar">
+            <a href="#" class="logo"><i class="fa-solid fa-house-medical"></i> MedVantage</a>
+            <ul class="nav-menu" id="menuList">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Clinical Services</a></li>
+                <li><a href="#tools">Diagnostic Tools</a></li>
+                <li><a href="#directory">Specialists</a></li>
+                <li><a href="#book">Appointments</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#book" class="btn btn-outline" style="padding: 10px 24px;">Emergency Desk</a>
+            </div>
+            <div class="menu-toggle" id="toggleBtn"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- CORE HERO SUITE -->
+    <section class="hero" id="home">
+        <div class="container hero-wrapper">
+            <div class="hero-content">
+                <span class="badge">Next-Generation Health Infrastructure</span>
+                <h1>Next-Gen Healthcare <span>Engine Ecosystem</span></h1>
+                <p>Access advanced diagnostic calculators, medical node profiling metrics, and real-time appointment validation mechanics instantly via unified portals.</p>
+                <div class="hero-btn-group">
+                    <a href="#book" class="btn btn-primary">Schedule Procedure <i class="fa-solid fa-calendar-check"></i></a>
+                    <a href="#tools" class="btn btn-outline">Compute Vitals</a>
+                </div>
+            </div>
+            <div class="hero-graphic-container">
+                <!-- Stationary Node Module containing Spinning Ring Asset -->
+                <div class="glass-display-node">
+                    <div class="inner-spinning-ring"></div>
+                    <i class="fa-solid fa-laptop-medical core-static-icon"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- METRICS STRIP -->
+    <div class="container">
+        <div class="stats-strip">
+            <div class="stats-grid">
+                <div class="stat-box"><h3>99.4%</h3><p>Diagnostic Accuracy</p></div>
+                <div class="stat-box"><h3>250+</h3><p>Medical Consultants</p></div>
+                <div class="stat-box"><h3>18M+</h3><p>Data Evaluations</p></div>
+                <div class="stat-box"><h3>24/7</h3><p>Emergency Teleops</p></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TABBED SERVICES MANAGEMENT -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Clinical Specialty Ecosystem</h2>
+                <p>Toggle through specialized medical environments engineered to service full-scale health computing solutions.</p>
+            </div>
+            <div class="tabs-container">
+                <button class="tab-trigger active-tab" onclick="switchTab(event, 'cardio')">Cardiology Suite</button>
+                <button class="tab-trigger" onclick="switchTab(event, 'neuro')">Neurology Lab</button>
+                <button class="tab-trigger" onclick="switchTab(event, 'pediatric')">Pediatrics Clinic</button>
+            </div>
+
+            <!-- Tab 1 -->
+            <div class="tab-view active-view" id="cardio">
+                <div class="tab-content">
+                    <h3>Advanced Cardiovascular Analytics</h3>
+                    <p>Comprehensive monitoring matrices managing heart rate indexes, high fidelity arterial diagnostics, and arterial micro-flow validations.</p>
+                    <br>
+                    <a href="#book" class="btn btn-primary">Contact Cardiologist</a>
+                </div>
+                <div class="tab-image-mock"><i class="fa-solid fa-heart-pulse" style="color: #ef4444;"></i></div>
+            </div>
+
+            <!-- Tab 2 -->
+            <div class="tab-view" id="neuro">
+                <div class="tab-content">
+                    <h3>Neurological Mapping Arrays</h3>
+                    <p>Mapping complex central nerve pathways utilizing structured system calculations ensuring deep brain response configurations remain optimal.</p>
+                    <br>
+                    <a href="#book" class="btn btn-primary">Contact Neurologist</a>
+                </div>
+                <div class="tab-image-mock"><i class="fa-solid fa-brain" style="color: #a855f7;"></i></div>
+            </div>
+
+            <!-- Tab 3 -->
+            <div class="tab-view" id="pediatric">
+                <div class="tab-content">
+                    <h3>Pediatric Development Supervision</h3>
+                    <p>Dedicated clinical infrastructure engineered to optimize neonatal and developmental tracking metrics through clean modular oversight.</p>
+                    <br>
+                    <a href="#book" class="btn btn-primary">Contact Pediatrician</a>
+                </div>
+                <div class="tab-image-mock"><i class="fa-solid fa-child" style="color: #f59e0b;"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOXED HEALTH CALCULATION SUITE (DISTINCT BORDERS SEGS) -->
+    <section class="tools-section" id="tools">
+        <div class="container tools-layout-grid">
+            
+            <!-- BMI Matrix Card -->
+            <div class="calculator-matrix">
+                <div class="matrix-title"><i class="fa-solid fa-calculator" style="color: var(--primary);"></i> Body Mass Index Engine</div>
+                <div class="separate-bordered-grid">
+                    <div class="isolated-border-box">
+                        <label>Jism Ka Wazan / Weight (KG)</label>
+                        <input type="number" id="inputWeight" placeholder="Ex: 68">
+                    </div>
+                    <div class="isolated-border-box">
+                        <label>Aap Ka Qad / Height (CM)</label>
+                        <input type="number" id="inputHeight" placeholder="Ex: 172">
+                    </div>
+                    <div class="isolated-border-box span-full-box summary-display-box" id="bmiResultPanel">
+                        <div id="bmiScore">--.--</div>
+                        <div id="bmiLabel">Fill the isolated fields to execute calculations</div>
+                    </div>
+                </div>
+                <button class="btn btn-primary" style="width: 100%; justify-content: center; margin-top: 20px;" onclick="calculateMetrics()">Compute Vitals Matrix</button>
+            </div>
+
+            <!-- Symptom Processing Matrix -->
+            <div class="checker-matrix">
+                <div>
+                    <div class="matrix-title"><i class="fa-solid fa-stethoscopes" style="color: var(--accent);"></i> Real-Time Symptom Assessor</div>
+                    <p style="font-size: 14px; margin-bottom: 20px;">Select primary critical symptoms to instantly review medical conditional feedback logs.</p>
+                    
+                    <div class="symptom-node" onclick="toggleSymptom(this, 'fever')">
+                        <i class="fa-solid fa-temperature-high"></i> High Grade Fever (Tez Bukhar)
+                    </div>
+                    <div class="symptom-node" onclick="toggleSymptom(this, 'cough')">
+                        <i class="fa-solid fa-lungs"></i> Persistent Dry Cough (Khushk Khansi)
+                    </div>
+                    <div class="symptom-node" onclick="toggleSymptom(this, 'fatigue')">
+                        <i class="fa-solid fa-battery-quarter"></i> Extreme Muscle Fatigue (Thakawat)
+                    </div>
+                </div>
+                
+                <div class="isolated-border-box summary-display-box span-full-box" style="margin-top: 15px; border-style: solid;" id="symptomOutputBox">
+                    <div style="font-weight: 700; color: var(--text-heading);" id="symptomStatus">No Symptoms Flagged</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CLINICAL SPECIALISTS ENGINE -->
+    <section class="directory-section" id="directory">
+        <div class="container">
+            <div class="section-header">
+                <h2>Elite Medical Staff Directory</h2>
+                <p>Filter through world-class clinical practitioners certified across diverse institutional treatment branches.</p>
+            </div>
+            
+            <div class="filter-ribbon">
+                <button class="filter-tag active-tag" onclick="filterStaff(event, 'all')">All Practitioners</button>
+                <button class="filter-tag" onclick="filterStaff(event, 'cardio')">Cardiology</button>
+                <button class="filter-tag" onclick="filterStaff(event, 'neuro')">Neurology</button>
+            </div>
+
+            <div class="directory-grid">
+                <!-- Dr 1 -->
+                <div class="doctor-card" data-dept="cardio">
+                    <div class="avatar-frame"><i class="fa-solid fa-user-doctor"></i></div>
+                    <h3>Dr. Sarah Rahman</h3>
+                    <p style="color: var(--primary); font-weight: 700; font-size: 14px; text-transform: uppercase; margin-bottom: 12px;">Senior Cardiologist</p>
+                    <p style="font-size: 14px; color: var(--text-muted);">14+ Years Active Clinical Infrastructure Oversight.</p>
+                </div>
+                <!-- Dr 2 -->
+                <div class="doctor-card" data-dept="neuro">
+                    <div class="avatar-frame"><i class="fa-solid fa-user-doctor"></i></div>
+                    <h3>Dr. Kamran Malik</h3>
+                    <p style="color: var(--accent); font-weight: 700; font-size: 14px; text-transform: uppercase; margin-bottom: 12px;">Neurosurgeon Specialist</p>
+                    <p style="font-size: 14px; color: var(--text-muted);">Harvard Medical Fellowship Alumnus Trainee.</p>
+                </div>
+                <!-- Dr 3 -->
+                <div class="doctor-card" data-dept="cardio">
+                    <div class="avatar-frame"><i class="fa-solid fa-user-doctor"></i></div>
+                    <h3>Dr. Asad Rizvi</h3>
+                    <p style="color: var(--primary); font-weight: 700; font-size: 14px; text-transform: uppercase; margin-bottom: 12px;">Interventional Consultant</p>
+                    <p style="font-size: 14px; color: var(--text-muted);">Specialized in structural cardiac micro-treatments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIPELINE APPOINTMENT BOOKING CONSOLE -->
+    <section class="booking-section" id="book">
+        <div class="container">
+            <div class="section-header">
+                <h2>Secure Consultation Booking Desk</h2>
+                <p>Register records inside the protected institutional cloud pipeline matrix to queue up instantly.</p>
+            </div>
+
+            <div class="booking-container">
+                <form class="form-pipeline" id="appointmentForm">
+                    <div class="input-group">
+                        <label>Full Patient Name</label>
+                        <input type="text" id="patientName" required placeholder="Ex: Rimsha Fareed">
+                    </div>
+                    <div class="input-group">
+                        <label>Contact Email Route</label>
+                        <input type="email" id="patientEmail" required placeholder="name@domain.com">
+                    </div>
+                    <div class="input-group">
+                        <label>Target Clinical Department</label>
+                        <select id="targetDept">
+                            <option value="Cardiology Diagnostics">Cardiology Diagnostics Suite</option>
+                            <option value="Neurological Operations">Neurological Operations Unit</option>
+                            <option value="General Checkup Matrix">General Checkup Matrix</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Preferred Calendar Date</label>
+                        <input type="date" id="bookingDate" required>
+                    </div>
+                    <div class="input-group span-full-box">
+                        <label>Clinical Notes / Medical History Summary</label>
+                        <textarea id="medicalNotes" rows="4" placeholder="Mention active symptoms or chronic condition summaries here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary span-full-box" style="justify-content: center; border-radius: var(--radius-md);">
+                        Transmit Pipeline Request <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCALE REGISTRY FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>MedVantage Suite</h3>
+                    <p>Enterprise health deployment frameworks optimizing digital front-end patient workflows across modular layouts.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Clinical Hubs</h4>
+                    <ul>
+                        <li><a href="#services">Cardio Diagnostics</a></li>
+                        <li><a href="#services">Neurobiology Track</a></li>
+                        <li><a href="#services">Surgical Matrices</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Vitals Engines</h4>
+                    <ul>
+                        <li><a href="#tools">BMI Calculator</a></li>
+                        <li><a href="#tools">Symptom Assessor</a></li>
+                        <li><a href="#directory">Staff Finder</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Regulatory</h4>
+                    <ul>
+                        <li><a href="#">Privacy Framework</a></li>
+                        <li><a href="#">Data Encryption</a></li>
+                        <li><a href="#">API Documentation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 MedVantage Institutional Frameworks. Engineered for full responsive viewport scalability.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
